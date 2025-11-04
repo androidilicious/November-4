@@ -21,4 +21,6 @@ Thumbs.db
 *.log
 *.out
 *.err
+
+# Ignore large data file
 data/WDIData.csv
