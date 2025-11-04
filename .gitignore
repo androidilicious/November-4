@@ -23,4 +23,4 @@ Thumbs.db
 *.err
 
 # Ignore large data file
-data/WDIData.csv
+../data/WDIData.csv
